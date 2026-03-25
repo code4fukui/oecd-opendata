@@ -1,18 +1,21 @@
 # oecd-opendata
-日本語のREADMEはこちらです: [README.ja.md](README.ja.md)
 
-Visualizing changes in annual working hours by country using OECD data.
+A Web/Code project by [Code for FUKUI](https://github.com/code4fukui).
 
-## Demo
-The project is available at https://code4fukui.github.io/oecd-opendata/hoursworked.html
+**Live demo**: https://code4fukui.github.io/oecd-opendata/hoursworked.html/
 
-## Features
-- Displays the change in average daily working hours for selected countries from 1970 to 2020 in 10-year intervals
-- Includes a bar chart showing the decrease in daily working hours between the start and end years
-- Provides a line chart visualizing the yearly trends in daily working hours for the selected countries
+## Technology Stack
 
-## Data / API
-The data is sourced from the OECD's "Hours worked" dataset: https://data.oecd.org/emp/hours-worked.htm
+
+## Installation & Setup
+
+No build step required. Clone the repository and open `index.html` in a browser,
+or visit the live demo at https://code4fukui.github.io/oecd-opendata/hoursworked.html/
+
+## Contributing
+
+Contributions are welcome. Please open an issue or pull request on GitHub.
 
 ## License
-This project is licensed under the [MIT License](LICENSE).
+
+MIT License. See [LICENSE](./LICENSE) for details.
